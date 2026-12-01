@@ -30,7 +30,7 @@ test('2026 - Day 1: part 1', () => {
   expect(part1(data)).toBe(33712536);
 });
 
-// test('2026 - Day 1: part 2', () => {
-//   expect(part2(exampleData)).toBe(undefined)
-//   // expect(part2(data)).toBe(undefined)
-// })
+test('2026 - Day 1: part 2', () => {
+  expect(part2(exampleData)).toBe(193050);
+  expect(part2(data)).toBe(39373224);
+});
